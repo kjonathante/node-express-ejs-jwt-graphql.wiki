@@ -1,4 +1,5 @@
-```exports.authenticate = function( username, password, callback ) {
+```
+exports.authenticate = function( username, password, callback ) {
   db.pool().query({  
     sql: 'SELECT id, password_hash, email_address, first_name, last_name FROM users WHERE username = ?',
     values: [username],
